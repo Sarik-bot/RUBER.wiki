@@ -13,4 +13,4 @@
 
 **issue 3 and 4):** when try to predict the unreferenced score for test set gives this error:
 Number of ways to split should evenly divide the split dimension, but got split_dim 0 (size = 1) and num_split 2
-at Line 145 of unreferenced_metric.py file.
+at Line 141 of unreferenced_metric.py file.
