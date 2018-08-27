@@ -11,6 +11,5 @@
 3) Find the Ruber metric's score for all the generated replies of second part of LarryKing dataset with different temperatures for model trained from 3 million toronto_books dataset.
 4) Find the Ruber metric's score for all the generated replies of second part of LarryKing dataset with different temperatures for model trained from second part of Larry King dataset.
 
-**issue 3 and 4):** when try to predict the unreferenced score for test set gives this error:
-Number of ways to split should evenly divide the split dimension, but got split_dim 0 (size = 1) and num_split 2
-at Line 141 of unreferenced_metric.py file.
+not completed:
+4) part experiments are not completed yet.
