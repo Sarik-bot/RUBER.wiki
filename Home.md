@@ -17,7 +17,7 @@
 
 **Todo List:**
 1) Compute Ruber metric value of responses generated for whole LK dataset. (unref model trained on 3m toronto_books)
-2) Compare the output with the Ruber metric value of responsed generated for LK_part1
+2) Compare the output with the Ruber metric value of responses generated for LK_part1
 
 **September 10 2018**
 By comparing the Ruber metric of responses generated for LK_part1 and whole LK dataset, the Ruber metric for whole LK responses with various temperatures are higher than LK_part1 responses.
