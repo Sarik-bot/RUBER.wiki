@@ -10,3 +10,16 @@
  b) train unreferenced metric model for second part.
 3) Find the Ruber metric's score for all the generated replies of second part of LarryKing dataset with different temperatures for model trained from 3 million toronto_books dataset.
 4) Find the Ruber metric's score for all the generated replies of second part of LarryKing dataset with different temperatures for model trained from second part of Larry King dataset.
+
+
+**August 27 2018**
+1) Ruber metrics results for LK_part1 generated responses. (There wasn't any pattern in the Ruber metric value for generated response by increasing the temperature value)
+
+**Todo List:**
+1) Compute Ruber metric value of responses generated for whole LK dataset. (unref model trained on 3m toronto_books)
+2) Compare the output with the Ruber metric value of responsed generated for LK_part1
+
+**September 10 2018**
+By comparing the Ruber metric of responses generated for LK_part1 and whole LK dataset, the Ruber metric for whole LK responses with various temperatures are higher than LK_part1 responses.
+Number of trained queries for LK_part1 is 115k
+Number of trained queries for whole LK is 253k
