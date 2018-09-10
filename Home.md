@@ -20,6 +20,7 @@
 2) Compare the output with the Ruber metric value of responses generated for LK_part1
 
 **September 10 2018**
+
 By comparing the Ruber metric of responses generated for LK_part1 and whole LK dataset, the Ruber metric for whole LK responses with various temperatures are higher than LK_part1 responses.
 Number of trained queries for LK_part1 is 115k
 Number of trained queries for whole LK is 253k
