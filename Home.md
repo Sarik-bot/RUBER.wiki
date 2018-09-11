@@ -26,6 +26,6 @@ Number of trained queries for LK_part1 is 115k
 Number of trained queries for whole LK is 253k
 
 **Todo List:**
-1) Train the unreferenced model for more epochs, in order to be sure that the whole data has been trained (since in each train_step we are randomly sample from queries/replies). Then, check if it convergence or not.
+1) Train the unreferenced model of Ruber metric for more epochs, in order to be sure that the whole data has been trained (since in each train_step we are randomly sample from queries/replies). Then, check if it is convergence or not.
 2) Sample some generated sentences from LK dataset (for each temperature) and rate them according to various aspects like grammatically, semantically, syntactically with ranges from 1-5 and then compare their human annotated scores with the Ruber metric values.
  
